@@ -3,6 +3,7 @@
 # 小猫快跑
 ## 需要注意使用配套taketwo的安装包（app-taketwo2.0.3-stepfix-v2-signed.apk），不然不能实现有步数的功能。
 Windows 桌面路线模拟工具，支持雷电模拟器和 Android Studio 原生 AVD。
+有任何问题邮箱联系miaomiaolinmiao@gmail.comgmail.com
 
 **[下载小猫快跑 2.0.2 正式版（Windows 64 位安装向导）](https://github.com/linmiao09/GKD_TakeTwo_monipao/releases/download/v2.0.2/XiaoMaoKuaiPao-2.0.2-Windows-x64-Setup.exe)** · [查看发布说明](https://github.com/linmiao09/GKD_TakeTwo_monipao/releases/tag/v2.0.2) · [SHA-256 校验文件](https://github.com/linmiao09/GKD_TakeTwo_monipao/releases/download/v2.0.2/SHA256SUMS.txt)
 
